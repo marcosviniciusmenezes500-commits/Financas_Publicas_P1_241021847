@@ -94,7 +94,8 @@
   3. *Implantação:* execução documentada, regular e com propósito negocial.
   4. *Avaliação periódica:* monitoramento contínuo de mudanças legais e operacionais.
 * **Fórmula da Economia Líquida:**
-  $$\text{Economia Líquida} = \text{Redução de Tributos} - \text{Custos Adicionais do Plano (consultoria, sistemas e conformidade)}$$
+  $$\text{Economia Líquida} =
+  \text{Redução de Tributos} - \text{Custos Adicionais do Plano (consultoria, sistemas e conformidade)}$$
 * **Regra Prática de Decisão:** se a margem de lucro efetiva for **inferior** à presunção legal (ou houver elevado volume de créditos de PIS/Cofins), o **Lucro Real** tende a ser mais vantajoso; se for **superior**, o **Lucro Presumido** tende a vencer.
 
 ### Elisão, Evasão e Elusão Fiscal (Crepaldi, Cap. 6 / Aula 27)
