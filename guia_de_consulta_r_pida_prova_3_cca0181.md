@@ -1,6 +1,5 @@
 # Guia de Consulta Rápida – Prova 3 (CCA0181)
 ---
-
 ## 1. Sistema Tributário Nacional, Princípios e Contabilidade Societária x Fiscal (Aulas 3 a 9)
 
 ### Conceitos-Chave e Estrutura Básica (CTN – Lei nº 5.172/1966)
@@ -30,9 +29,7 @@
   * *CPC 06 (Arrendamentos):* reconhecimento de ativo de direito de uso e passivo de arrendamento (depreciação + juros no resultado societário), enquanto o Fisco deduz a contraprestação paga/incorrida conforme regras fiscais.
   * *CPC 25 (Provisões, Passivos e Ativos Contingentes):* provisões contábeis (ex.: contingências trabalhistas ou fiscais prováveis) são **indedutíveis (adição temporária)** até a efetiva liquidação ou trânsito em julgado.
   * *CPC 27 e CPC 01 (Ativo Imobilizado e Impairment):* taxas de depreciação societária (vida útil econômica) diferem das taxas fiscais (Receita Federal), e perdas por *impairment* só são dedutíveis na baixa definitiva do bem.
-
 ---
-
 ## 2. Tributos sobre o Consumo, Folha e Tributos Regulatórios (Aulas 10, 11, 13 a 19, 24)
 
 ### Tributos Indiretos sobre o Consumo (Sistema Atual Pré-Transição)
@@ -56,9 +53,7 @@
 * **FGTS:** alíquota de **$8\%$** sobre a remuneração ($2\%$ para menor aprendiz), encargo exclusivo do empregador.
 * **INSS Retido do Empregado:** tabela progressiva descontada em folha (obrigação de repasse no Passivo, não é despesa da empresa).
 * **CIDE-Remessas para o Exterior:** incide sobre PJ brasileira que detém licença de uso, adquire conhecimento tecnológico, assina contrato de transferência de tecnologia, serviços técnicos ou remete *royalties* ao exterior (contratos averbados no INPI e registrados no Bacen), destinando-se a financiar a interação universidade-empresa.
-
 ---
-
 ## 3. Tributação do Lucro (IRPJ/CSLL) e Regimes de Tributação (Aulas 9, 24, 25, 27)
 
 ### Alíquotas Gerais de IRPJ e CSLL (RIR/2018 – Decreto nº 9.580/2018)
@@ -88,9 +83,7 @@
   * *Imunidade:* limitação constitucional ao poder de tributar (templos, partidos, sindicatos, **instituições de educação e assistência social sem fins lucrativos**). Afasta **impostos** (não afasta contribuições sociais automaticamente, salvo cumprimento dos requisitos específicos da seguridade).
   * *Requisitos do Art. 14 do CTN:* não distribuir patrimônio ou rendas; aplicar integralmente no país os recursos na manutenção dos objetivos institucionais; manter escrituração regular.
   * *Isenção:* dispensa legal do pagamento de tributo (pode ser revogada por lei, respeitada a anterioridade quando aplicável).
-
 ---
-
 ## 4. Planejamento Tributário, Elisão vs. Evasão e Responsabilidade dos Sócios (Aulas 26 a 29)
 
 ### Planejamento Tributário (Crepaldi, Cap. 5 / Aula 27)
@@ -119,9 +112,7 @@
 * **Responsabilidade Pessoal dos Sócios e Administradores (Art. 135, III, do CTN):**
   * O mero inadimplemento do tributo **não** gera responsabilidade automática dos sócios (Súmula 430 STJ).
   * O patrimônio pessoal responde quando houver atos praticados com **excesso de poderes**, **infração de lei, contrato social ou estatuto**, ou **dissolução irregular** da sociedade (Súmula 435 STJ).
-
 ---
-
 ## 5. Reforma Tributária e Seminários Finais (Aulas 12, 21 a 23, 29 a 32) — *Alta Probabilidade de Cobrança*
 
 ### Reforma Tributária sobre o Consumo (EC nº 132/2023 e LC nº 214/2025)
@@ -152,9 +143,7 @@
 * **Impactos da EC nº 132/2023 e LC nº 214/2025 nas Universidades e Pesquisa:**
   * Preservação das imunidades constitucionais (recíproca e das instituições de educação/assistência social sem fins lucrativos) perante o **IBS e a CBS**.
   * Previsão de regimes específicos e desonerações (alíquota zero/isenção) para aquisições e importações destinadas a pesquisa científica e tecnológica realizada por ICTs (Instituições Científicas, Tecnológicas e de Inovação) e instituições credenciadas no CNPq.
-
 ---
-
 ## 6. Dicas de Prova (Estilo Prof. Jeremias Arraes, Pêgas e Crepaldi)
 
 ### Estrutura de Resposta Discursiva (Método R-F-C)
