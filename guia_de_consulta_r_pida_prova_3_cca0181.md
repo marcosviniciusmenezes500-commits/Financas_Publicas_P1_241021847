@@ -1,10 +1,4 @@
 # Guia de Consulta Rápida – Prova 3 (CCA0181)
-
-* **Instituição:** Universidade de Brasília (UnB) – Departamento de Ciências Contábeis e Atuariais (DCCA)
-* **Disciplina:** Contabilidade Tributária (CCA0181) | **Professor:** Jeremias Arraes
-* **Data da Avaliação:** 26/11/2026 | **Escopo:** Todo o conteúdo (Aulas 1 a 31 e Seminários)
-* **Modalidade:** Individual e sem consulta (permitido apenas uso de calculadora)
-
 ---
 
 ## 1. Sistema Tributário Nacional, Princípios e Contabilidade Societária x Fiscal (Aulas 3 a 9)
